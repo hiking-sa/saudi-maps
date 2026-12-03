@@ -1,0 +1,280 @@
+{
+ "v": 1,
+ "regions": {
+  "asir": {
+   "name": "منطقة عسير",
+   "name_en": "'Asir Province",
+   "file": "regions/asir.pmtiles",
+   "size": 22004043,
+   "md5": "5011cdf1c0200fe941bf586211257add",
+   "updated": "2026-12-03",
+   "layers": [
+    "base",
+    "terrain"
+   ],
+   "schema": "protomaps",
+   "source": "20261202",
+   "terrain": {
+    "contours": {
+     "file": "terrain/asir-contours.pmtiles",
+     "size": 47667889,
+     "md5": "b53f387f61f3dd2adda057b975e835f8",
+     "updated": "2026-11-09"
+    },
+    "dem": {
+     "file": "terrain/asir-dem.pmtiles",
+     "size": 30652921,
+     "md5": "93b0323abd70f333aac56366f5aa294c",
+     "updated": "2026-11-09"
+    }
+   }
+  },
+  "baha": {
+   "name": "منطقة الباحة",
+   "name_en": "Al-Bahah Province",
+   "file": "regions/baha.pmtiles",
+   "size": 5268044,
+   "md5": "7117fcc68b7f15c0cf075e7861258196",
+   "updated": "2026-12-03",
+   "layers": [
+    "base",
+    "terrain"
+   ],
+   "schema": "protomaps",
+   "source": "20261202",
+   "terrain": {
+    "contours": {
+     "file": "terrain/baha-contours.pmtiles",
+     "size": 9395573,
+     "md5": "5aa8f6e45ca2a847cce71f18625cc726",
+     "updated": "2026-11-09"
+    },
+    "dem": {
+     "file": "terrain/baha-dem.pmtiles",
+     "size": 4988473,
+     "md5": "2c187dbd00039ce50c3efc23e4dd5b23",
+     "updated": "2026-11-09"
+    }
+   }
+  },
+  "eastern": {
+   "name": "المنطقة الشرقية",
+   "name_en": "Eastern Province",
+   "file": "regions/eastern.pmtiles",
+   "size": 57252945,
+   "md5": "15c9b284421f0d7c28c16961a858ee78",
+   "updated": "2026-12-03",
+   "layers": [
+    "base"
+   ],
+   "schema": "protomaps",
+   "source": "20261202"
+  },
+  "hail": {
+   "name": "منطقة حائل",
+   "name_en": "Ḥa'il Province",
+   "file": "regions/hail.pmtiles",
+   "size": 41268457,
+   "md5": "8096c38d19d6957ef30bf3ffe6e5aaf2",
+   "updated": "2026-12-03",
+   "layers": [
+    "base"
+   ],
+   "schema": "protomaps",
+   "source": "20261202"
+  },
+  "jazan": {
+   "name": "منطقة جازان",
+   "name_en": "Jazan Province",
+   "file": "regions/jazan.pmtiles",
+   "size": 14339714,
+   "md5": "886001edf62b3f0a22a6084c0ebb38fa",
+   "updated": "2026-12-03",
+   "layers": [
+    "base",
+    "terrain"
+   ],
+   "schema": "protomaps",
+   "source": "20261202",
+   "terrain": {
+    "contours": {
+     "file": "terrain/jazan-contours.pmtiles",
+     "size": 6467817,
+     "md5": "05ad418b9792b37ee3937b391d9d2a6f",
+     "updated": "2026-11-09"
+    },
+    "dem": {
+     "file": "terrain/jazan-dem.pmtiles",
+     "size": 4664887,
+     "md5": "84a704766765b63208a8296bbed35150",
+     "updated": "2026-11-09"
+    }
+   }
+  },
+  "jouf": {
+   "name": "منطقة الجوف",
+   "name_en": "Al Jawf Region",
+   "file": "regions/jouf.pmtiles",
+   "size": 34986103,
+   "md5": "29220068f603a5022574e127453c0717",
+   "updated": "2026-12-03",
+   "layers": [
+    "base"
+   ],
+   "schema": "protomaps",
+   "source": "20261202"
+  },
+  "madinah": {
+   "name": "منطقة المدينة المنورة",
+   "name_en": "Medina Province",
+   "file": "regions/madinah.pmtiles",
+   "size": 35938904,
+   "md5": "b352d1aacf74ac20b4f009b2daebb6be",
+   "updated": "2026-12-03",
+   "layers": [
+    "base",
+    "terrain"
+   ],
+   "schema": "protomaps",
+   "source": "20261202",
+   "terrain": {
+    "contours": {
+     "file": "terrain/madinah-contours.pmtiles",
+     "size": 70442701,
+     "md5": "152e2f63341809fc3ba7ed417949c204",
+     "updated": "2026-11-09"
+    },
+    "dem": {
+     "file": "terrain/madinah-dem.pmtiles",
+     "size": 56619125,
+     "md5": "e850e3f7748dfb719cb8320d32677d23",
+     "updated": "2026-11-09"
+    }
+   }
+  },
+  "makkah": {
+   "name": "منطقة مكة المكرمة",
+   "name_en": "Makkah Region",
+   "file": "regions/makkah.pmtiles",
+   "size": 40810354,
+   "md5": "b38ec15728c625850c84dd843b6689a5",
+   "updated": "2026-12-03",
+   "layers": [
+    "base",
+    "terrain"
+   ],
+   "schema": "protomaps",
+   "source": "20261202",
+   "terrain": {
+    "contours": {
+     "file": "terrain/makkah-contours.pmtiles",
+     "size": 48782642,
+     "md5": "f1e5dcf67a1ebf56afd27e9a0604138d",
+     "updated": "2026-11-09"
+    },
+    "dem": {
+     "file": "terrain/makkah-dem.pmtiles",
+     "size": 46796652,
+     "md5": "592ae7500d216f22f8a678526bc94bad",
+     "updated": "2026-11-09"
+    }
+   }
+  },
+  "najran": {
+   "name": "منطقة نجران",
+   "name_en": "Najran Region",
+   "file": "regions/najran.pmtiles",
+   "size": 8892005,
+   "md5": "2f7c3e3c7283d982d9914d459e91ddf5",
+   "updated": "2026-12-03",
+   "layers": [
+    "base",
+    "terrain"
+   ],
+   "schema": "protomaps",
+   "source": "20261202",
+   "terrain": {
+    "contours": {
+     "file": "terrain/najran-contours.pmtiles",
+     "size": 35412861,
+     "md5": "ed6712dc5467c39c7340ff9e1e4d08bb",
+     "updated": "2026-11-09"
+    },
+    "dem": {
+     "file": "terrain/najran-dem.pmtiles",
+     "size": 44631606,
+     "md5": "f82d963283592f838116e2b36efff2ab",
+     "updated": "2026-11-09"
+    }
+   }
+  },
+  "northern-borders": {
+   "name": "منطقة الحدود الشمالية",
+   "name_en": "Northern Borders Province",
+   "file": "regions/northern-borders.pmtiles",
+   "size": 34120486,
+   "md5": "5118fbe2e5a32be4dbb42336350172a3",
+   "updated": "2026-12-03",
+   "layers": [
+    "base"
+   ],
+   "schema": "protomaps",
+   "source": "20261202"
+  },
+  "qassim": {
+   "name": "منطقة القصيم",
+   "name_en": "Al-Qassim Province",
+   "file": "regions/qassim.pmtiles",
+   "size": 33490433,
+   "md5": "079ac6be590d5206e50dc994827402c3",
+   "updated": "2026-12-03",
+   "layers": [
+    "base"
+   ],
+   "schema": "protomaps",
+   "source": "20261202"
+  },
+  "riyadh": {
+   "name": "منطقة الرياض",
+   "name_en": "Riyadh Region",
+   "file": "regions/riyadh.pmtiles",
+   "size": 102230852,
+   "md5": "951a49053dd4e9f63cf4e0aa22c8f3cc",
+   "updated": "2026-12-03",
+   "layers": [
+    "base"
+   ],
+   "schema": "protomaps",
+   "source": "20261202"
+  },
+  "tabuk": {
+   "name": "منطقة تبوك",
+   "name_en": "Tabuk Province",
+   "file": "regions/tabuk.pmtiles",
+   "size": 32087302,
+   "md5": "66c1934164f681da981466089664d3cd",
+   "updated": "2026-12-03",
+   "layers": [
+    "base",
+    "terrain"
+   ],
+   "schema": "protomaps",
+   "source": "20261202",
+   "terrain": {
+    "contours": {
+     "file": "terrain/tabuk-contours.pmtiles",
+     "size": 60146129,
+     "md5": "47b6d0d7259a8ec102a7f9cf9c0a0581",
+     "updated": "2026-11-09"
+    },
+    "dem": {
+     "file": "terrain/tabuk-dem.pmtiles",
+     "size": 57510538,
+     "md5": "9fb92e62b6a920bc56f53f554ca0df77",
+     "updated": "2026-11-09"
+    }
+   }
+  }
+ },
+ "updated": "2026-12-03"
+}
