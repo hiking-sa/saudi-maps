@@ -1,0 +1,31 @@
+المناطق: 13 ['asir', 'baha', 'eastern', 'hail', 'jazan', 'jouf', 'madinah', 'makkah', 'najran', 'northern-borders', 'qassim', 'riyadh', 'tabuk']
+194700 osm.geojsonseq
+Overture release: 2026-11-18.0
+columns: {'id': 'VARCHAR', 'geometry': "GEOMETRY('OGC:CRS84')", 'confidence': 'DOUBLE', 'websites': 'VARCHAR[]', 'emails': 'VARCHAR[]', 'socials': 'VARCHAR[]', 'phones': 'VARCHAR[]', 'brand': 'STRUCT(wikidata VARCHAR, "names" STRUCT("primary" VARCHAR, common MAP(VARCHAR, VARCHAR), rules STRUCT(variant VARCHAR, "', 'addresses': 'STRUCT(freeform VARCHAR, locality VARCHAR, postcode VARCHAR, region VARCHAR, country VARCHAR)[]', 'names': 'STRUCT("primary" VARCHAR, common MAP(VARCHAR, VARCHAR), rules STRUCT(variant VARCHAR, "language" VARCHAR, perspectives S', 'sources': 'STRUCT(property VARCHAR, dataset VARCHAR, license VARCHAR, record_id VARCHAR, update_time VARCHAR, confidence DOUBLE, "b', 'operating_status': 'VARCHAR', 'basic_category': 'VARCHAR', 'taxonomy': 'STRUCT("primary" VARCHAR, hierarchy VARCHAR[], alternates VARCHAR[])', 'version': 'INTEGER', 'bbox': 'STRUCT(xmin DOUBLE, xmax DOUBLE, ymin DOUBLE, ymax DOUBLE)', 'theme': 'VARCHAR', 'type': 'VARCHAR'}
+COPY (SELECT names.primary AS name, COALESCE(TRY(element_at(names.common,'ar')[1]),'') AS name_ar, basic_category AS cat,
+       (bbox.xmin+bbox.xmax)/2 AS lon,(bbox.ymin+bbox.ymax)/2 AS lat
+     FROM read_parquet('s3://overturemaps-us-west-2/release/2026-11-18.0/theme=places/type=place/*', hive_partitioning=1)
+     WHERE bbox.xmin BETWEEN 34.4 AND 55.8 AND bbox.ymin BETWEEN 16.2 AND 32.3 AND COALESCE(confidence,1) >= 0.45)
+   TO 'ov.csv' (HEADER, DELIMITER ',')
+(433782,)
+[('restaurant', 45906), ('fashion_and_apparel_store', 20250), ('personal_or_beauty_service', 14871), (None, 12241), ('coffee_shop', 12068), ('hotel', 11630), ('real_estate_service', 10724), ('casual_eatery', 10286), ('food_and_beverage_store', 9905), ('hardware_home_and_garden_store', 9600), ('automotive_service', 8851), ('cafe', 8519), ('historic_site', 8498), ('professional_service', 8384), ('hospital', 7628), ('shopping', 6789), ('home_service', 6588), ('fast_food_restaurant', 6518), ('travel_service', 6429), ('event_or_party_service', 6416), ('electronics_store', 5758), ('pharmacy_and_drug_store', 5642), ('financial_service', 5630), ('place_of_learning', 5578), ('corporate_or_business_office', 5439), ('dental_clinic', 5098), ('gym', 4639), ('auto_dealer', 4580), ('wellness_service', 4558), ('bank_or_credit_union', 4460), ('muslim_place_of_worship', 4203), ('attorney_or_law_firm', 3768), ('manufacturer', 3731), ('shopping_mall', 3567), ('bar', 3563), ('government_office', 3521), ('gas_station', 3464), ('sport_or_fitness_facility', 3242), ('park', 3173), ('college_university', 3161)]
+-rw-r--r-- 1 runner runner 36M Dec  4 04:58 ov.csv
+OSM: 57481 Overture: 37855 {'northern-borders': 1226, 'jouf': 1589, 'qassim': 6938, 'hail': 2713, 'riyadh': 26950, 'baha': 535, 'najran': 1282, 'asir': 4342, 'tabuk': 3547, 'jazan': 2885, 'madinah': 6859, 'makkah': 20726, 'eastern': 15744}
+total 4.5M
+-rw-r--r-- 1 runner runner   745 Dec  4 04:58 _bbox.json
+-rw-r--r-- 1 runner runner  194K Dec  4 04:58 asir.json
+-rw-r--r-- 1 runner runner   27K Dec  4 04:58 baha.json
+-rw-r--r-- 1 runner runner  747K Dec  4 04:58 eastern.json
+-rw-r--r-- 1 runner runner  127K Dec  4 04:58 hail.json
+-rw-r--r-- 1 runner runner  126K Dec  4 04:58 jazan.json
+-rw-r--r-- 1 runner runner   70K Dec  4 04:58 jouf.json
+-rw-r--r-- 1 runner runner  334K Dec  4 04:58 madinah.json
+-rw-r--r-- 1 runner runner 1022K Dec  4 04:58 makkah.json
+-rw-r--r-- 1 runner runner   56K Dec  4 04:58 najran.json
+-rw-r--r-- 1 runner runner   55K Dec  4 04:58 northern-borders.json
+-rw-r--r-- 1 runner runner  317K Dec  4 04:58 qassim.json
+-rw-r--r-- 1 runner runner  1.3M Dec  4 04:58 riyadh.json
+-rw-r--r-- 1 runner runner  143K Dec  4 04:58 tabuk.json
+Completed 6.5 KiB/6.5 KiB (20.6 KiB/s) with 1 file(s) remainingdownload: s3://saudi-maps/index.json to ./index.json           
+{'asir': 4342, 'baha': 535, 'eastern': 15744, 'hail': 2713, 'jazan': 2885, 'jouf': 1589, 'madinah': 6859, 'makkah': 20726, 'najran': 1282, 'northern-borders': 1226, 'qassim': 6938, 'riyadh': 26950, 'tabuk': 3547}
+Completed 8.8 KiB/8.8 KiB (18.3 KiB/s) with 1 file(s) remainingupload: ./index.json to s3://saudi-maps/index.json             
